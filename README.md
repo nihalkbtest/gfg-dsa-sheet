@@ -1,2 +1,3 @@
-# gfg-dsa-sheet
-Solutions to the DSA Sheet from GFG. 
+# GFG DSA Sheet  
+
+This Repository contains solutions to DSA Problems from Geeks for Geeks in Python/C++. 
